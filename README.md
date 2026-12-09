@@ -67,3 +67,14 @@ The application is an educational prototype. Priority queue tie handling and cos
 ## Project Purpose
 
 This project was developed to demonstrate classical artificial intelligence search strategies, graph-based problem-solving, and interactive Python application development.
+
+
+## Application Preview
+
+### Main Interface
+
+![Main Interface](interface.png)
+
+### Graph Visualization
+
+![Graph Visualization](graph-visualization.png)
